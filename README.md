@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
 |  |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0876-middle-of-the-linked-list) |
 ## Merge Sort
 |  |
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0234-palindrome-linked-list) |
 ## Tournament Sort
 |  |
 | ------- |
