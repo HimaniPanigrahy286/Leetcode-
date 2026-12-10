@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/1882-process-tasks-using-servers) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2295-replace-elements-in-an-array](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/0169-majority-element) |
 | [1207-unique-number-of-occurrences](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/1207-unique-number-of-occurrences) |
+| [2295-replace-elements-in-an-array](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Dynamic Programming
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/HimaniPanigrahy286/Leetcode-/tree/master/2295-replace-elements-in-an-array) |
 ## Ordered Set
 |  |
 | ------- |
